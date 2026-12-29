@@ -1,0 +1,49 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091"
+  },
+  "id": "dooly.doolys-mod",
+  "name": "Doolys Mod",
+  "version": "v1.3.0",
+  "developer": "Dooly",
+  "description": "Save decoration styles and apply them, plus auto build.",
+  "settings": {
+    "gap": {
+      "type": "int",
+      "name": "Gap",
+      "description": "Space between your route and hazards. Lower is harder.",
+      "default": 60,
+      "min": 30,
+      "max": 150
+    },
+    "seed": {
+      "type": "int",
+      "name": "Seed",
+      "description": "Change for a different wave corridor.",
+      "default": 1,
+      "min": 0,
+      "max": 99999
+    },
+    "density": {
+      "type": "int",
+      "name": "Density",
+      "description": "Percent of blocks that get styled.",
+      "default": 100,
+      "min": 10,
+      "max": 100
+    },
+    "no-repeat": {
+      "type": "bool",
+      "name": "Avoid repeats",
+      "description": "Avoid the same variation on neighbouring blocks.",
+      "default": true
+    }
+  },
+  "tags": [
+    "editor",
+    "utility"
+  ]
+}
